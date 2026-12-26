@@ -3,21 +3,28 @@ import Link from "next/link";
 import { ArrowLeft, ArrowRight } from "lucide-react";
 import type { Block, Chapter } from "@/lib/content";
 
+function Inline({ text }: { text: string }) {
+  const parts = text.split(/(\*\*[^*]+\*\*)/g);
+  return parts.map((part, index) =>
+    part.startsWith("**") && part.endsWith("**") ? <strong key={index}>{part.slice(2, -2)}</strong> : part,
+  );
+}
+
 function Prose({ blocks }: { blocks: Block[] }) {
   return (
     <div className="doc-prose">
       {blocks.map((block, index) => {
         if (block.type === "h2") return <h2 className="doc-h2" key={index}>{block.text}</h2>;
         if (block.type === "h3") return <h3 className="doc-h3" key={index}>{block.text}</h3>;
-        if (block.type === "quote") return <blockquote className="doc-quote" key={index}>{block.text}</blockquote>;
-        if (block.type === "emphasis") return <p className="doc-emphasis" key={index}>{block.text}</p>;
-        if (block.type === "standard") return <p className="doc-standard" key={index}>{block.text}</p>;
+        if (block.type === "quote") return <blockquote className="doc-quote" key={index}><Inline text={block.text} /></blockquote>;
+        if (block.type === "emphasis") return <p className="doc-emphasis" key={index}><Inline text={block.text} /></p>;
+        if (block.type === "standard") return <p className="doc-standard" key={index}><Inline text={block.text} /></p>;
         if (block.type === "ul" || block.type === "ol") {
           const List = block.type === "ol" ? "ol" : "ul";
           return (
             <List className={block.type === "ol" ? "doc-numbered" : "doc-list"} key={index}>
               {block.items.map((item) => (
-                <li key={item}>{item}</li>
+                <li key={item}><Inline text={item} /></li>
               ))}
             </List>
           );
@@ -39,7 +46,7 @@ function Prose({ blocks }: { blocks: Block[] }) {
                   <thead>
                     <tr>
                       {head.map((cell) => (
-                        <th key={cell}>{cell}</th>
+                        <th key={cell}><Inline text={cell} /></th>
                       ))}
                     </tr>
                   </thead>
@@ -48,7 +55,7 @@ function Prose({ blocks }: { blocks: Block[] }) {
                   {rows.map((row, rowIndex) => (
                     <tr key={rowIndex}>
                       {row.map((cell, cellIndex) => (
-                        <td key={cellIndex}>{cell}</td>
+                        <td key={cellIndex}><Inline text={cell} /></td>
                       ))}
                     </tr>
                   ))}
@@ -57,7 +64,7 @@ function Prose({ blocks }: { blocks: Block[] }) {
             </div>
           );
         }
-        if ("text" in block) return <p key={index}>{block.text}</p>;
+        if ("text" in block) return <p key={index}><Inline text={block.text} /></p>;
         return null;
       })}
     </div>

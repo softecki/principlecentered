@@ -25,6 +25,7 @@ export function SiteHeader() {
           <Link href="/progress">Progress</Link>
           <Link href="/understand">See Differently</Link>
           <Link href="/family">Family</Link>
+          <Link href="/constitution">Constitution</Link>
           <Link href="/#contents">Identity</Link>
           <Link href="/principles">Principles</Link>
           <Link href="/declaration">Declaration</Link>
@@ -67,6 +68,11 @@ export function SiteHeader() {
               <li>
                 <Link href="/family" className={pathname.startsWith("/family") ? "is-active" : undefined}>
                   <span>•</span>Family library
+                </Link>
+              </li>
+              <li>
+                <Link href="/constitution" className={pathname.startsWith("/constitution") ? "is-active" : undefined}>
+                  <span>•</span>Personal constitution
                 </Link>
               </li>
               <li>

@@ -1,5 +1,5 @@
-const CACHE = "pcp-shell-v1";
-const PRECACHE = ["/", "/progress", "/family", "/offline.html"];
+const CACHE = "pcp-shell-v2";
+const PRECACHE = ["/", "/progress", "/family", "/constitution", "/offline.html"];
 
 self.addEventListener("install", (event) => {
   event.waitUntil(caches.open(CACHE).then((cache) => cache.addAll(PRECACHE)).then(() => self.skipWaiting()));

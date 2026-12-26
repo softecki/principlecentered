@@ -24,6 +24,9 @@ export default function HomePage() {
             <Link href="/family" className="cover-cta-secondary">
               Open family library
             </Link>
+            <Link href="/constitution" className="cover-cta-secondary">
+              Read my personal constitution
+            </Link>
             <Link href="/identity/who-i-choose-to-become" className="cover-cta-secondary">
               Read the identity document
             </Link>
@@ -61,6 +64,19 @@ export default function HomePage() {
             <span>04</span>
             <strong>Form your identity</strong>
             <p>Read the principle-centered personal document below.</p>
+          </Link>
+        </div>
+      </section>
+
+      <section className="toc-section" id="constitution">
+        <p className="philosophy-label">Personal constitution</p>
+        <h2 className="toc-heading">My Personal Constitution</h2>
+        <p className="toc-intro">
+          A framework for principled living, personal governance and meaningful contribution. Read the preamble, the nineteen articles, the final declaration, and the appendices in order.
+        </p>
+        <div className="cover-cta-row">
+          <Link href="/constitution" className="cover-cta">
+            Open the constitution
           </Link>
         </div>
       </section>

@@ -170,7 +170,7 @@ body.install-open .cover-brand { font-size: clamp(2.6rem, 7vw, 5.2rem); }
 
 .chapter-hero { display: grid; gap: 1.25rem; margin-bottom: 2rem; }
 .chapter-kicker { display: flex; flex-wrap: wrap; gap: 0.55rem; margin-bottom: 0.85rem; font-family: var(--font-ui), sans-serif; letter-spacing: 0.14em; text-transform: uppercase; color: var(--bronze); font-size: 0.72rem; }
-.chapter-hero h1 { font-family: var(--font-display), serif; max-width: 16ch; font-size: clamp(2.4rem, 6vw, 4.2rem); font-weight: 600; line-height: 0.98; }
+.chapter-hero h1 { font-family: var(--font-display), serif; max-width: 18ch; font-size: clamp(2.2rem, 5.4vw, 3.8rem); font-weight: 600; line-height: 0.98; }
 .chapter-subtitle { max-width: 36rem; color: var(--ink-soft); margin-top: 0.9rem; font-size: 1.08rem; }
 .chapter-hero-media { position: relative; overflow: hidden; min-height: 280px; border-radius: 1.2rem; }
 .chapter-hero-veil { position: absolute; inset: 0; pointer-events: none; background: linear-gradient(transparent 40%, #10262b2e); }
@@ -235,14 +235,19 @@ body.install-open .cover-brand { font-size: clamp(2.6rem, 7vw, 5.2rem); }
 .category-bar-head { display: flex; justify-content: space-between; font-family: var(--font-ui), sans-serif; }
 .note-card { display: grid; gap: 0.45rem; padding: 1rem; }
 .note-card h3 { margin: 0; font-family: var(--font-display), serif; font-size: 1.25rem; }
+.constitution-meta { display: grid; gap: 0.25rem; margin: 1rem 0 0.4rem; font-family: var(--font-ui), sans-serif; color: var(--ink-soft); }
+.constitution-meta p { margin: 0; }
 .family-book-card { padding: 1.25rem; border-radius: 1.2rem; }
 .family-book-card h2 { font-size: clamp(1.8rem, 4vw, 2.4rem); line-height: 1.05; margin: 0.35rem 0 0.55rem; }
 .family-chapter-count { font-family: var(--font-ui), sans-serif; letter-spacing: 0.08em; text-transform: uppercase; color: var(--bronze); font-size: 0.85rem; }
 .illusion-frame { overflow: hidden; border: 1px solid var(--line); border-radius: 1rem; background: #f3efe6; }
 .illusion-image { width: 100%; height: auto; display: block; }
 .interpretation-table-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: 0.95rem; background: white; }
-.interpretation-table { width: 100%; min-width: 36rem; border-collapse: collapse; }
-.interpretation-table th, .interpretation-table td { text-align: left; vertical-align: top; border-bottom: 1px solid var(--line); padding: 0.75rem 0.9rem; }
+.interpretation-table { width: 100%; border-collapse: collapse; }
+.interpretation-table th, .interpretation-table td { text-align: left; vertical-align: top; border-bottom: 1px solid var(--line); padding: 0.75rem 0.9rem; overflow-wrap: break-word; }
+@media (max-width: 700px) {
+  .interpretation-table th:first-child, .interpretation-table td:first-child { width: 40%; min-width: 8.25rem; }
+}
 .interpretation-table th { font-family: var(--font-ui), sans-serif; letter-spacing: 0.08em; text-transform: uppercase; color: var(--bronze); background: var(--mist); font-size: 0.74rem; }
 .constitution-principle { border-left: 3px solid var(--forest); background: white; padding: 0.85rem 1rem; border-radius: 0 0.85rem 0.85rem 0; font-style: italic; }
 .install-banner { position: fixed; left: 0; right: 0; bottom: 0; z-index: 60; pointer-events: none; padding: 0.65rem; }
