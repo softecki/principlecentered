@@ -1,0 +1,30 @@
+export const interpretationRows = [
+  ["An employee makes a mistake", "He is incompetent.", "He needs training."],
+  ["Someone disagrees with you", "They disrespect me.", "They have a different perspective."],
+  ["A business fails", "I am a failure.", "I have something to learn."],
+  ["Someone is quiet", "They are arrogant.", "They may be uncomfortable."],
+  ["A teammate misses a deadline", "They don’t take the work seriously.", "They may be overloaded or unclear on priorities."],
+  ["A spouse comes home late", "They don’t care about the family.", "They may be under unusual pressure at work."],
+  ["A child refuses to talk", "They are rebellious and rude.", "They may be scared, confused, or overwhelmed."],
+  ["A friend cancels plans", "I am not important to them.", "Something urgent may have come up."],
+  ["A customer complains", "They are difficult and unreasonable.", "They may be trying to protect a real need."],
+  ["A manager gives hard feedback", "They are attacking me.", "They may be trying to help me grow."],
+  ["Someone does not reply quickly", "They are ignoring me on purpose.", "They may be focused, traveling, or processing."],
+  ["A partner asks many questions", "They don’t trust me.", "They want clarity before deciding."],
+  ["A colleague stays silent in a meeting", "They have nothing valuable to contribute.", "They may need more time or psychological safety."],
+  ["You receive criticism publicly", "They want to embarrass me.", "They may be protecting a standard, clumsily."],
+  ["Money is tight at home", "We are doomed and irresponsible.", "We need a clearer plan and shared priorities."],
+  ["Someone prays or worships differently", "They are wrong and less sincere.", "They may be sincere within a different map of meaning."],
+  ["A neighbor does not greet you", "They dislike me.", "They may be distracted, tired, or shy."],
+  ["A project is delayed", "People around me are unreliable.", "The system, scope, or resources may be the issue."],
+  ["You lose an opportunity", "Life is unfair to me.", "There may be preparation or positioning still needed."],
+  ["Someone sets a boundary", "They are selfish and cold.", "They are protecting capacity and integrity."],
+];
+
+export const tomatoRows = [
+  ["What this is", "An opportunity to make more money.", "Additional weight on an already heavy attempt."],
+  ["Emotional meaning", "Hope, progress, a chance to provide.", "Fear of loss, fatigue, another unproductive load."],
+  ["Intellectual meaning", "If yield and market work, this can grow income.", "If inputs exceed return, this will drain the house."],
+  ["What they want when they ask for help", "Support, questions that grow the idea, shared effort.", "Caution, proof, and protection from waste."],
+  ["What they may hear if the other map stays closed", "“You are blocking me.”", "“You are putting pressure on me.”"],
+];
